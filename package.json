@@ -1,0 +1,33 @@
+{
+  "name": "upi-service-architecture",
+  "version": "1.0.0",
+  "description": "Complete UPI service implementation with bank services, NPCI gateway, and mobile web app",
+  "main": "index.js",
+  "scripts": {
+    "start": "./start-all.sh",
+    "stop": "./stop-all.sh", 
+    "test-data": "./create-test-data.sh",
+    "dev": "./start-all.sh",
+    "install-all": "cd bservices/sbi && npm install && cd ../icici && npm install && cd ../../npci && npm install && cd ../upi && npm install && cd ..",
+    "clean": "rm -rf */node_modules */package-lock.json logs/*.log logs/*.pid"
+  },
+  "keywords": [
+    "upi",
+    "payments", 
+    "banking",
+    "fintech",
+    "nodejs",
+    "nextjs",
+    "mongodb"
+  ],
+  "author": "UPI Service Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/upi-service-architecture.git"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}
